@@ -1,0 +1,5 @@
+Caso Práctico A: Gestión de Gastos
+Contexto: Una empresa necesita una plataforma donde los usuarios vean sus movimientos bancarios, gráficas de ahorro y perfil de usuario en tiempo real.
+
+Por qué SPA: Si el usuario hace clic en "Ver Gráficas", no quieres que la pantalla parpadee en blanco mientras recarga. La SPA permite que solo el componente de la gráfica se actualice mientras el menú lateral se mantiene intacto.
+Experiencia: Se siente como una App nativa del celular, pero en el navegador.
